@@ -1,0 +1,1 @@
+CREATE SCHEMA commerce_workshop AUTHORIZATION postgres;
